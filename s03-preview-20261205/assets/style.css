@@ -189,6 +189,7 @@ main{max-width:1060px;margin:0 auto;padding:18px 14px 40px}
 .board-head .benefit{display:inline-block;background:#fff;border:2px solid var(--teal);color:var(--teal-dark);font-weight:800;border-radius:999px;padding:4px 14px;font-size:.9rem}
 .board-head p{line-height:1.75;font-size:.93rem;margin:10px 0 0}
 .op-card{position:relative;background:var(--note1);border-radius:6px;box-shadow:var(--shadow);padding:22px 18px 16px;margin-top:22px;transform:rotate(.6deg)}
+.cta-card{transform:rotate(-.5deg)}
 .op-card h2{margin:0 0 10px;font-size:1.05rem}
 .code-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .code-row code{
